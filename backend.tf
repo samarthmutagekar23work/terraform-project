@@ -12,7 +12,7 @@ terraform {
    backend "s3" {
      bucket         = "mydev-project-terraform-sample-batch-6719"
      key            = "infra/terraform.tfstate"
-     region         = "us-east-1"
+     region         = "ap-southeast-2"
      dynamodb_table = "my-dynamodb-table"
      encrypt        = true
    }
