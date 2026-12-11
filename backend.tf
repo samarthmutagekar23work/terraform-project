@@ -9,11 +9,12 @@ terraform {
   }
 
 
-   backend "s3" {
-     bucket         = "mydev-project-terraform-sample-batch-6719"
-     key            = "infra/terraform.tfstate"
-     region         = "ap-southeast-2"
-     dynamodb_table = "my-dynamodb-table"
-     encrypt        = true
-   }
+  
+  backend "s3" {
+    bucket         = "mydev-project-terraform-sample-batch-3334"
+    key            = "dev/terraform.tfstate"
+    region         = "ap-south-1"
+    dynamodb_table = "my-dynamodb-table"
+    encrypt        = true
+  }
 }
